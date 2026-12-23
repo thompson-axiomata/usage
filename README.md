@@ -1,6 +1,8 @@
 ## Dublin Core Metadata Terms · Independent study guide
 
-[Open teaching example in Thompson Axiomata WebVOWL](https://webvowl.thompsonaxiomata.com/#dcmi-example) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/dcmi/) · [Publisher resource](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/)
+[Explore Dublin Core Metadata Terms in WebVOWL](https://webvowl.thompsonaxiomata.com/#dcmi-official) · [Teaching example in WebVOWL](https://webvowl.thompsonaxiomata.com/#dcmi-example) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/dcmi/) · [Publisher resource](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/)
+
+2020-01-20 specification · DCMI. Merged Terms, Elements, Type Vocabulary and Abstract Model vocabularies. [Publisher source](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/dublin_core_terms.ttl)
 
 Compare dc:creator with dcterms:creator before deciding how to identify the author of a dataset. The fork tracks Usage Board decisions and term records.
 
