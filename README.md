@@ -14,7 +14,7 @@ flowchart LR
 
 *Illustrative relationships in plain language. Consult the publisher for formal definitions and reuse terms.*
 
-This personal fork follows [dcmi/usage](https://github.com/dcmi/usage) at [`4e7c0afd1c`](https://github.com/dcmi/usage/commit/4e7c0afd1c8030960544e967bf242feb24c5774a). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
+This Thompson Axiomata fork follows [dcmi/usage](https://github.com/dcmi/usage) at [`4e7c0afd1c`](https://github.com/dcmi/usage/commit/4e7c0afd1c8030960544e967bf242feb24c5774a). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
 
 ---
 
