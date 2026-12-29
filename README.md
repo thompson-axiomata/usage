@@ -1,8 +1,12 @@
-## Dublin Core Metadata Terms · Independent study guide
+## <img src="axiomata/mark.svg" width="26" alt="Thompson Axiomata logo"> Dublin Core Metadata Terms · Independent study guide
 
 [Explore Dublin Core Metadata Terms in WebVOWL](https://webvowl.thompsonaxiomata.com/#dcmi-official) · [Teaching example in WebVOWL](https://webvowl.thompsonaxiomata.com/#dcmi-example) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/dcmi/) · [Publisher resource](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/)
 
 2020-01-20 specification · DCMI. Merged Terms, Elements, Type Vocabulary and Abstract Model vocabularies. [Publisher source](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/dublin_core_terms.ttl)
+
+<a href="axiomata/ontology-map.svg"><img src="axiomata/ontology-map.svg" alt="Dublin Core Metadata Terms architecture: who, what, when, how it connects, terms and custody"></a>
+
+**[About this map](axiomata/README.md)**
 
 <p align="center"><a href="https://thompson-axiomata.github.io/usage/"><img src="https://raw.githubusercontent.com/thompson-axiomata/usage/axiomata-docs/webvowl.png" width="860" alt="WebVOWL graph of Dublin Core Metadata Terms, vocabulary"></a></p>
 
